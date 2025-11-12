@@ -1,0 +1,3 @@
+# Install Keras 3 last. See https://keras.io/getting_started/ for more details.
+!pip install -q -U keras-nlp
+!pip install -q -U keras>=3
